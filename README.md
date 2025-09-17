@@ -4,6 +4,8 @@ The Food Ordering System is built using the Laravel framework, which harnesses t
 
 Furthermore, the application offers dedicated panels for both staff members and administrators (restaurant owner) to manage incoming customer orders. These panels serve distinct roles within the system. The administrator panel grants full control over the entire system, whereas the staff panel is designed specifically for managing tasks related to customer orders, reservations, complaints, and other responsibilities pertinent to their roles.
 
+[Here’s the Step-By-Step Guide to Develop a Food Ordering System in Laravel.](https://www.sevensquaretech.com/laravel-online-food-ordering-website-code-github/)
+
 # `Available Features`
 
 -   Admin panel
